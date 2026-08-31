@@ -1,0 +1,36 @@
+End-to-end Deep Learning Project - ANN
+      DataSet
+          Classification
+             1. Basic Feature Engineering - Transformation
+                                        Convert Categorical Variables into Numerical
+                                        Standardization Process
+
+              2. Create ANN -
+                             Apply Drop-out => disable some Nodes in forward & backword 
+                                              Propogation, So Model doesn't Overfit
+
+                             Fit the Model
+                             Calculate the Loss
+                             Use Optimizer
+                             Train the Model
+              3. Convert Model into file formate -
+                                               Pickel formate
+                                               .h5 file formate - use this formate so we can
+                                                                  reuse weights and deploy in
+                                                                  any environment
+
+              4. CReate a Web App using Streamlit -
+                                                  Integrate our Model
+                                                  Deploy in Streamlit Cloud
+
+
+---------------------------------------------
+Virtual environment creation Steps
+      
+                                                  
+
+
+
+                             
+                           
+
