@@ -1,0 +1,17 @@
+flask
+gensim
+ipykernel
+matplotlib
+memory_profiler
+NLTK
+numpy
+numpy 
+pandas
+pandas 
+scikeras
+scikit-learn
+seaborn
+spacy
+streamlit
+tensorboard
+tensorflow==2.19.0
