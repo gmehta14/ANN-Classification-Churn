@@ -14,4 +14,4 @@ seaborn
 spacy
 streamlit
 tensorboard
-tensorflow==2.19.0
+tensorflow-cpu
